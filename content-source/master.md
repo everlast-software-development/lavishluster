@@ -32,13 +32,13 @@ All-in-One Cleanser
 
 Soft facial foaming cleanser for cleansed, glowing, and youthful skin.
 
-Application Secret: Apply to damp face and neck, massage gently in circular motions, and rinse with plenty of water. Use morning and night.
+Application Secret: Apply to damp face and neck, massage gently in circular motions, and rinse with plenty of water.
 
 Enhanced Benefits: Achieves a professional-grade deep cleanse while effortlessly removing makeup; purifies the skin by neutralizing blemish-causing bacteria; harmonizes and rebalances skin tone; infuses lasting moisture to combat early signs of aging; and creates a protective shield against urban pollution and environmental stressors.
 
 Active Ingredients: Hazel Water (5%), Hydroviton® Plus (3%), Coco Glucoside.
 
-Scientific Evidence: All-in-one cleansing; natural toning; 48-hour hydration.
+Scientific Evidence: All-in-one cleansing; natural toner; 48-hour hydration.
 
 STEP 1: NOURISH & REPAIR — SERUMS
 
@@ -54,7 +54,7 @@ Enhanced Benefits: Triggers deep cellular regeneration for a visibly younger app
 
 Active Ingredients: AC ExoVitalize (5%), Phylderm® Vegetal (5%), Reproage® (2%).
 
-Scientific Evidence: 80% renewed and luminous skin; skin acts like it did 17 years ago after 2 months, with 62% younger-looking skin.
+Scientific Evidence: 80% renewed and luminous skin; skin acts like it did 17 years ago after 2 months.
 
 LUSTER BRIGHTEN 3.0
 
@@ -68,7 +68,7 @@ Enhanced Benefits: Unveils a brighter and more even-toned complexion; actively t
 
 Active Ingredients: Vitamin C (5%), Vitamin F (3%), Orange Tree Stem Cells (2%), Vitamin E, Plant-Based Proteoglycans.
 
-Scientific Evidence: 75% detoxed and renewed skin; 75% more even and smooth skin ; 63% blemishes reduced; 12 years rejuvenated skin.
+Scientific Evidence: 75% detoxed and renewed skin; 63% blemishes reduced; 12 years rejuvenated skin.
 
 LUSTER LINE-ERASER
 
@@ -120,7 +120,7 @@ Night serum with a high concentration of glycolic acid to exfoliate and eliminat
 
 Application Secret: Apply at night to clean face and neck. Use sunscreen the following morning.
 
-Enhanced Benefits: Resurfaces the skin by removing dead cells and deep-seated debris; fades marks, scars, and blemishes; stimulates rapid skin turnover; tightens the look of pores and balances oil production; and restores a healthy glow.
+Enhanced Benefits: Resurfaces the skin by removing dead cells and deep-seated debris; fades the appearance of marks, scars, and blemishes; stimulates rapid skin turnover; tightens the look of pores and balances oil production; and brings back a lost, healthy glow.
 
 Active Ingredients: Glycolic Acid (20%), Purified Water.
 
@@ -210,7 +210,7 @@ Invisible Night Mask
 
 Intensive anti-aging treatment with 0.29% pure retinol while you sleep.
 
-Application Secret: Apply a thin layer to clean face and neck before going to sleep. Do not rinse. Use 2–3 times per week.
+Application Secret: Apply a thin layer to clean face and neck before going to sleep. Do not rinse.
 
 Enhanced Benefits: Boosts the skin’s natural ability to firm and tighten; delivers a visible lifting effect by morning; supports collagen and hyaluronic acid production; smooths wrinkles and proactively fights aging; and refines the appearance of pores, scars, and post-blemish marks.
 
@@ -228,7 +228,7 @@ Slimming, firming, anti-cellulite, and anti-aging body gel.
 
 Application Secret: Apply to target body areas such as thighs, abdomen, and arms with an upward massage until fully absorbed. Use daily.
 
-Enhanced Benefits: Targets stubborn fat deposits to redefine the body silhouette; enhances firmness and elastic recovery; visibly smooths the appearance of cellulite; revitalizes microcirculation with a cooling sensation; and features a lightweight, non-staining formula.
+Enhanced Benefits: Targets stubborn fat deposits to redefine the body silhouette; enhances firmness and elastic recovery; visibly smooths the appearance of cellulite; revitalizes microcirculation with a cooling, fresh sensation; and features a lightweight, non-staining formula.
 
 Active Ingredients: Glutrapeptide® (1%), Cafeisilane SC® (3%), Hydroviton® Plus (1%), Menthol.
 
@@ -254,7 +254,7 @@ LUSTER INSTANT GLOW SHOT
 
 Flash Effect Ampoules
 
-Application Secret: Apply to clean face and neck before makeup or whenever an instant pick-me-up effect is desired.
+Application Secret: Apply to clean face and neck before makeup or for an instant 'pick-me-up' effect.
 
 Enhanced Benefits: Delivers an immediate pick-me-up, erases signs of fatigue and jet lag, and provides an instant lifting and radiant effect.
 
@@ -278,7 +278,7 @@ LUSTER COLLAGEN EYE REVIVE
 
 Collagen Patches
 
-Application Secret: Apply patches to the under-eye area for 15–20 minutes. For an intensified effect, keep them in the refrigerator before use.
+Application Secret: Apply patches to the under-eye area. For an intensified effect, keep them in the refrigerator before use.
 
 Enhanced Benefits: Instantly refreshes tired eyes, reduces puffiness and dark circles, and smooths fine lines for a luminous gaze.
 
@@ -318,7 +318,7 @@ Wireless Multi-Action Face Mask
 
 Application Secret: Use for 20 minutes on clean skin. Select the desired LED light color according to your skin needs. Use 3–4 times per week.
 
-Enhanced Benefits: Harnesses 8 wavelengths—7 LED colors plus NIR—to rejuvenate, clear imperfections, and firm the skin from within. Features a full-face treatment design, medical-grade antibacterial silicone, 100% wireless operation, and AI-powered skin diagnosis for a personalized routine.
+Enhanced Benefits: ULTIMATE LED & NIR FACE MASK. Features 8 wavelengths, InstaSkin Pro AI Software, and a NEW REMOTE for wireless, modern, and simplified control. 100% Medical Grade Silicone - Antibacterial, ergonomic, and flexible. Non-marking with eye protection.
 
 Scientific Evidence: 90% of users achieved desired results in 4 weeks; 75% fewer wrinkles; 33% more collagen. CE and FDA certified.
 
@@ -348,7 +348,7 @@ LLLT Scalp System
 
 Application Secret: Use for 10 minutes daily or 4 times per week on a clean scalp for at least 12 weeks.
 
-Enhanced Benefits: Uses a powerful LLLT-LED system with 352 diodes—Red LED plus NIR—to reactivate hair follicles, boost scalp circulation, and reduce shedding. Features AI-powered scalp diagnosis, 100% wireless operation, Bluetooth for music, and flexible medical-grade silicone for a comfortable fit.
+Enhanced Benefits: LLLT-LED SYSTEM WITH 352 DIODES (650nm Red + 850nm NIR). • 100% Bluetooth Wireless for Music. • AI software for 95% medical accuracy scalp diagnosis in 2 minutes. • Made of antibacterial medical-grade silicone
 
 Scientific Evidence: Up to 35% more hair density in 4 months; significant reduction in hair loss in 3 months. CE and FDA certified.
 
@@ -358,7 +358,7 @@ Multiaction Facial Mask
 
 Application Secret: Use for 30 minutes on clean skin, selecting from 7 LED light colors for targeted treatment. Ideal for home use or travel.
 
-Enhanced Benefits: Features 1,064 LED lights and 7 targeted solutions for different skin needs, from anti-aging to imperfection control. Ophthalmologically compatible and 100% safe.
+Enhanced Benefits: Maximum Power: 1,064 LED LIGHTS. 7 WAVELENGTHS FOR 7 TARGETED SOLUTIONS. EASY TO USE · OPHTHALMOLOGICALLY COMPATIBLE · PERFECT FOR TRAVELLING · 100% SAFE DEVICE. Most Awarded (+20 International Awards)
 
 Scientific Evidence: 90% of patients showed 100% of the desired results after 12 LED therapy sessions.
 
@@ -368,7 +368,7 @@ Multi-Action Treatment
 
 Application Secret: Use CHIN MODE for slimming the chin and face, or NECK & DÉCOLLETÉ MODE for anti-aging treatment on the neck and décolleté.
 
-Enhanced Benefits: Combines Red LED and NIR light to improve firmness, redefine facial contours, and slim the chin. The device is 100% wireless, portable, and multifunctional, and can also be used on areas such as elbows or knees.
+Enhanced Benefits: Works on the dermis, stimulates cellular energy, and promotes elimination of localized fat. 100% Wireless, portable, and multifunction (also for elbows or knees).
 
 Scientific Evidence: More than 70% improvement in double-chin slimming, jawline sculpting, and neck-wrinkle reduction in 4 weeks.
 
@@ -378,7 +378,7 @@ Dual-Technology Device
 
 Application Secret: Use around the eye area to target wrinkles, puffiness, and dark circles.
 
-Enhanced Benefits: Combines Microstimulation / EMS and Red LED Light to improve microcirculation, boost collagen, and enhance skin elasticity. Customizable, portable, and 100% wireless.
+Enhanced Benefits: Triple action: younger, rested, and radiant eyes. Improves microcirculation and promotes collagen synthesis to reduce puffiness and dark circles. Microstimulation / EMS and Red LED Light. Customizable, portable, and 100% wireless.
 
 Scientific Evidence: 215% more elasticity and 77% fewer dark circles in 4 weeks.
 
@@ -390,7 +390,7 @@ Application Secret: Choose from three modes: UNIC DEEP CLEANSE for cleansing, UN
 
 Enhanced Benefits: A 3-in-1 device using 42°C Thermal Technology and Sonic Vibration to deeply cleanse, tone, and rejuvenate the face, neck, and décolleté. Portable, wireless, and multifunctional.
 
-Scientific Evidence: 3 times cleaner pores and 93% reduction in the nasolabial fold in minutes.
+Scientific Evidence: Cleaner pores and 93% reduction in the nasolabial fold in minutes.
 
 LUSTER TECH BODY SLIM X4
 
@@ -398,7 +398,7 @@ Multi-Action Body Device
 
 Application Secret: Use with UNIC BODY SLIM ACTION X4 gel in one of four modes for toning, fat burning, cellulite reduction, or an all-in-one treatment.
 
-Enhanced Benefits: An at-home body aesthetics device combining 4 technologies—LED, EMS, RF, and Slim—to reduce fat, reshape the silhouette, and firm the skin. Wireless, portable, and designed to deliver professional results.
+Enhanced Benefits: Most complete device for a more defined silhouette. Professional treatment from the comfort of home. Must be used with LUSTER BODY SLIM ACTION x4 gel. LED, EMS, RF, and Slim.
 
 Scientific Evidence: 100% of volunteers showed visible results after 5 weeks of use.
 

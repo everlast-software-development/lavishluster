@@ -17,7 +17,7 @@ export default function HomeSignature() {
   const p = getProduct(SIGNATURE_SLUG);
   if (!p) return null;
   const figure = p.display.evidence.find((e) => e.figure);
-  const context = p.stepInfo ? `Step ${p.stepInfo.number}, ${p.stepInfo.label}` : p.categoryInfo.label;
+  const context = p.stepInfo ? p.stepInfo.label : p.categoryInfo.label;
   return (
     <section className="home-signature" aria-labelledby="signature-title">
       <div className="home-signature__media">

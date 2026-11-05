@@ -1,6 +1,6 @@
 import { useParams } from 'react-router-dom';
 import Seo from '../../components/ui/Seo.jsx';
-import ProductImage from '../../components/ui/ProductImage.jsx';
+import ProductGallery from '../../components/product/ProductGallery.jsx';
 import CatalogGrid from '../../components/product/CatalogGrid.jsx';
 import Breadcrumb from '../../components/product/Breadcrumb.jsx';
 import ProductTabs from '../../components/product/ProductTabs.jsx';
@@ -77,18 +77,11 @@ export default function Product() {
         <header className="pdp-hero">
           <div className="container pdp-hero__grid">
             <div className="pdp-hero__media">
-              <ProductImage product={p} ratio={0.8} eager sizes="(min-width: 900px) 45vw, 100vw" className="pdp-mat" />
-              {p.images.gallery.length > 0 && (
-                <ul className="pdp-hero__gallery">
-                  {p.images.gallery.map((src, i) => (
-                    <li key={src}><img src={src} alt={`${p.name} — image ${i + 2}`} loading="lazy" decoding="async" /></li>
-                  ))}
-                </ul>
-              )}
+              <ProductGallery key={p.slug} product={p} ratio={0.8} sizes="(min-width: 900px) 45vw, 100vw" className="pdp-mat" />
             </div>
             <div className="pdp-hero__text">
               <Breadcrumb product={p} />
-              {p.stepInfo && <p className="pdp-hero__step">{`${p.stepInfo.display} · ${p.stepInfo.label}`}</p>}
+              {p.stepInfo && <p className="pdp-hero__step">{p.stepInfo.label}</p>}
               <p className="pdp-hero__name">{nb(p.name)}</p>
               <h1 id="product-title" className="pdp-hero__title">{nb(p.subtitle)}</h1>
               {p.shortDescription && <p className="pdp-hero__desc">{p.shortDescription}</p>}

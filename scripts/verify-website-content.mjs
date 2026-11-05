@@ -69,7 +69,7 @@ const PENDING = [
   [/Personal Dermatologist/i, '"Your Personal Dermatologist" headline'],
   [/Dermatological precision analysis/i, '"Dermatological precision analysis" bullet'],
   [/25\+ specialized formulas/i, '"25+ specialized formulas" line'],
-  [/650\s?nm/i, 'Centurion NIR 650 nm row'],
+  [/NIR,\s*650\s?nm/i, 'Centurion NIR 650 nm row'],
   [/XXX XXXX/, 'placeholder phone'],
   [/Dr\. Amira K\.|Fatima M\.|Sarah L\./, 'demo testimonial'],
   [/five-star|reviews?\b.*\d|\d\.\d rating/i, 'review count or rating'],

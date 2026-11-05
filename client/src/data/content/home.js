@@ -46,7 +46,7 @@ export const home = {
     title: 'The Science of Beautiful Skin',
     titleLines: ['The Science of', 'Beautiful Skin'],
     text: 'Our pharmaceutical-grade formulations deliver clinical results previously only available through professional aesthetic treatments.',
-    technologies: ['LED', 'NIR', 'LLLT', 'EMS', 'RF', 'Thermal', 'Sonic', 'Slim'],
+    technologies: ['LED', 'NIR', 'LLLT', 'EMS', 'RF', 'Sonic', 'Slim'],
     cta: { label: 'Discover The Science', to: '/science' },
   },
 

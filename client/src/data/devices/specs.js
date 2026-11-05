@@ -10,36 +10,34 @@ export const deviceSpecs = {
   'luster-centurion-led-pro-5-0': {
     technology: [
       { text: '8 wavelengths', from: 'enhancedBenefits' },
-      { text: '7 LED colors plus NIR', from: 'enhancedBenefits' },
-      { text: 'full-face treatment design', from: 'enhancedBenefits' },
-      { text: 'medical-grade antibacterial silicone', from: 'enhancedBenefits' },
-      { text: '100% wireless operation', from: 'enhancedBenefits' },
-      { text: 'AI-powered skin diagnosis', from: 'enhancedBenefits' },
+      { text: 'LED & NIR', from: 'enhancedBenefits' },
+      { text: 'InstaSkin Pro AI Software', from: 'enhancedBenefits' },
+      { text: 'wireless, modern, and simplified control', from: 'enhancedBenefits' },
+      { text: '100% Medical Grade Silicone', from: 'enhancedBenefits' },
+      { text: 'Non-marking with eye protection', from: 'enhancedBenefits' },
     ],
   },
   'luster-hair-growth-omega-5-0': {
     technology: [
-      { text: 'LLLT-LED system with 352 diodes', from: 'enhancedBenefits' },
-      { text: 'Red LED plus NIR', from: 'enhancedBenefits' },
-      { text: 'AI-powered scalp diagnosis', from: 'enhancedBenefits' },
-      { text: '100% wireless operation', from: 'enhancedBenefits' },
-      { text: 'Bluetooth for music', from: 'enhancedBenefits' },
-      { text: 'flexible medical-grade silicone', from: 'enhancedBenefits' },
+      { text: 'LLLT-LED SYSTEM WITH 352 DIODES', from: 'enhancedBenefits' },
+      { text: '650nm Red + 850nm NIR', from: 'enhancedBenefits' },
+      { text: '100% Bluetooth Wireless for Music', from: 'enhancedBenefits' },
+      { text: 'AI software for 95% medical accuracy scalp diagnosis', from: 'enhancedBenefits' },
+      { text: 'antibacterial medical-grade silicone', from: 'enhancedBenefits' },
     ],
   },
   'luster-korean-mask': {
     technology: [
-      { text: '1,064 LED lights', from: 'enhancedBenefits' },
-      { text: '7 LED light colors', from: 'applicationSecret' },
-      { text: 'Ophthalmologically compatible', from: 'enhancedBenefits' },
+      { text: '1,064 LED LIGHTS', from: 'enhancedBenefits' },
+      { text: '7 WAVELENGTHS FOR 7 TARGETED SOLUTIONS', from: 'enhancedBenefits' },
+      { text: 'OPHTHALMOLOGICALLY COMPATIBLE', from: 'enhancedBenefits' },
     ],
   },
   'luster-led-neck-and-chin-mask': {
     technology: [
-      { text: 'Red LED and NIR light', from: 'enhancedBenefits' },
-      { text: '100% wireless', from: 'enhancedBenefits' },
+      { text: '100% Wireless', from: 'enhancedBenefits' },
       { text: 'portable', from: 'enhancedBenefits' },
-      { text: 'multifunctional', from: 'enhancedBenefits' },
+      { text: 'multifunction', from: 'enhancedBenefits' },
     ],
     modes: [
       { label: 'CHIN MODE', description: 'slimming the chin and face', from: 'applicationSecret' },
@@ -51,8 +49,6 @@ export const deviceSpecs = {
       { text: 'Microstimulation / EMS', from: 'enhancedBenefits' },
       { text: 'Red LED Light', from: 'enhancedBenefits' },
       { text: 'Customizable', from: 'enhancedBenefits' },
-      { text: 'portable', from: 'enhancedBenefits' },
-      { text: '100% wireless', from: 'enhancedBenefits' },
     ],
   },
   'luster-thermo-sonic-2-0': {
@@ -60,8 +56,6 @@ export const deviceSpecs = {
       { text: '3-in-1 device', from: 'enhancedBenefits' },
       { text: '42°C Thermal Technology', from: 'enhancedBenefits' },
       { text: 'Sonic Vibration', from: 'enhancedBenefits' },
-      { text: 'Portable', from: 'enhancedBenefits' },
-      { text: 'wireless', from: 'enhancedBenefits' },
       { text: 'multifunctional', from: 'enhancedBenefits' },
     ],
     // modes: pending — V-02 (UNIC mode names)
@@ -72,8 +66,6 @@ export const deviceSpecs = {
       { text: 'EMS', from: 'enhancedBenefits' },
       { text: 'RF', from: 'enhancedBenefits' },
       { text: 'Slim', from: 'enhancedBenefits' },
-      { text: 'Wireless', from: 'enhancedBenefits' },
-      { text: 'portable', from: 'enhancedBenefits' },
     ],
     modes: [
       { label: 'toning', from: 'applicationSecret' },

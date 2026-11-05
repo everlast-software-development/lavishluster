@@ -30,15 +30,17 @@ for (const entry of Object.values(productImages)) {
 }
 
 /*
- * Primary images supplied as a single file directly in src/assets/products/ (outside the <slug>/
- * convention), used where they are: slug → file. The file must exist; it is bundled by the glob below.
+ * Primary images assigned explicitly: slug → file. Overrides the <slug>/ convention. The file is
+ * either loose in src/assets/products/ or inside another product's folder; it must exist.
+ * The two sculpt products deliberately use each other's images.
  */
 const PRIMARY_FILES = {
-  'luster-sculpt-and-lift': '/src/assets/products/LUSTER SCULPT & LIFT.webp',
+  'luster-sculpt-and-lift': '/src/assets/products/luster-overnight-retinol-sculpt/primary.webp',
+  'luster-overnight-retinol-sculpt': '/src/assets/products/LUSTER SCULPT & LIFT.webp',
 };
 const looseProductFiles = import.meta.glob('/src/assets/products/*.{webp,avif,jpg,jpeg,png}', { eager: true, import: 'default' });
 for (const [slug, path] of Object.entries(PRIMARY_FILES)) {
-  const url = looseProductFiles[path];
+  const url = looseProductFiles[path] || productFiles[path];
   if (!url) continue;
   const entry = (productImages[slug] ||= { primary: null, primaryAspect: null, gallery: [] });
   entry.primary = url;

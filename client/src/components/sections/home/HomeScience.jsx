@@ -6,8 +6,8 @@ import nb from '../../ui/nb.jsx';
 
 /**
  * 05 — The Science (pearl), no photograph. Left (columns 1–5): eyebrow,
- * two-line title, teaser, link. Right (columns 7–12): the eight technologies,
- * numbered 01–08, in a two-column hairline grid.
+ * two-line title, teaser, link. Right (columns 7–12): the seven technologies,
+ * numbered 01–07, in a two-column hairline grid.
  */
 export default function HomeScience() {
   const { eyebrow, title, titleLines, text, technologies, cta } = home.science;

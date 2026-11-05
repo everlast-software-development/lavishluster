@@ -8,10 +8,10 @@
     "shortDescription": "Soft facial foaming cleanser for cleansed, glowing, and youthful skin.",
     "category": "facial-treatment",
     "step": 0,
-    "applicationSecret": "Apply to damp face and neck, massage gently in circular motions, and rinse with plenty of water. Use morning and night.",
+    "applicationSecret": "Apply to damp face and neck, massage gently in circular motions, and rinse with plenty of water.",
     "enhancedBenefits": "Achieves a professional-grade deep cleanse while effortlessly removing makeup; purifies the skin by neutralizing blemish-causing bacteria; harmonizes and rebalances skin tone; infuses lasting moisture to combat early signs of aging; and creates a protective shield against urban pollution and environmental stressors.",
     "activeIngredients": "Hazel Water (5%), Hydroviton® Plus (3%), Coco Glucoside.",
-    "scientificEvidence": "All-in-one cleansing; natural toning; 48-hour hydration.",
+    "scientificEvidence": "All-in-one cleansing; natural toner; 48-hour hydration.",
     "verification": [
       "V-05"
     ]
@@ -28,7 +28,7 @@
     "applicationSecret": "Apply 2 drops to clean face and neck before any treatment. Always finish with SPF 50 sunscreen.",
     "enhancedBenefits": "Triggers deep cellular regeneration for a visibly younger appearance; refines skin texture and unifies tone; dramatically softens fine lines and persistent wrinkles; reinforces structural integrity and restores firmness and bounce; and illuminates the complexion with a natural, healthy radiance.",
     "activeIngredients": "AC ExoVitalize (5%), Phylderm® Vegetal (5%), Reproage® (2%).",
-    "scientificEvidence": "80% renewed and luminous skin; skin acts like it did 17 years ago after 2 months, with 62% younger-looking skin.",
+    "scientificEvidence": "80% renewed and luminous skin; skin acts like it did 17 years ago after 2 months.",
     "verification": []
   },
   {
@@ -43,10 +43,9 @@
     "applicationSecret": "Apply a few drops to clean face and neck, morning and/or night, before your moisturizer.",
     "enhancedBenefits": "Unveils a brighter and more even-toned complexion; actively targets and fades dark spots; smooths imperfections, scars, and post-acne marks; locks in essential moisture for a plump, hydrated feel; and neutralizes free radicals and urban pollutants.",
     "activeIngredients": "Vitamin C (5%), Vitamin F (3%), Orange Tree Stem Cells (2%), Vitamin E, Plant-Based Proteoglycans.",
-    "scientificEvidence": "75% detoxed and renewed skin; 75% more even and smooth skin; 63% blemishes reduced; 12 years rejuvenated skin.",
+    "scientificEvidence": "75% detoxed and renewed skin; 63% blemishes reduced; 12 years rejuvenated skin.",
     "verification": [
-      "V-05",
-      "V-11"
+      "V-05"
     ]
   },
   {
@@ -108,7 +107,7 @@
     "category": "facial-treatment",
     "step": 1,
     "applicationSecret": "Apply at night to clean face and neck. Use sunscreen the following morning.",
-    "enhancedBenefits": "Resurfaces the skin by removing dead cells and deep-seated debris; fades marks, scars, and blemishes; stimulates rapid skin turnover; tightens the look of pores and balances oil production; and restores a healthy glow.",
+    "enhancedBenefits": "Resurfaces the skin by removing dead cells and deep-seated debris; fades the appearance of marks, scars, and blemishes; stimulates rapid skin turnover; tightens the look of pores and balances oil production; and brings back a lost, healthy glow.",
     "activeIngredients": "Glycolic Acid (20%), Purified Water.",
     "scientificEvidence": "95% smoother and more exfoliated skin; 76% reduction in imperfections.",
     "verification": []
@@ -203,7 +202,7 @@
     "shortDescription": "Intensive anti-aging treatment with 0.29% pure retinol while you sleep.",
     "category": "facial-treatment",
     "step": 5,
-    "applicationSecret": "Apply a thin layer to clean face and neck before going to sleep. Do not rinse. Use 2–3 times per week.",
+    "applicationSecret": "Apply a thin layer to clean face and neck before going to sleep. Do not rinse.",
     "enhancedBenefits": "Boosts the skin’s natural ability to firm and tighten; delivers a visible lifting effect by morning; supports collagen and hyaluronic acid production; smooths wrinkles and proactively fights aging; and refines the appearance of pores, scars, and post-blemish marks.",
     "activeIngredients": "Pure Retinol (0.29%), Emullium Dermolea MB (5.5%), Phylderm® Vegetal (5%), Gatuline® In-Tense (2%), Pore Reductyl NT (2%), Vitamin E (1.5%).",
     "scientificEvidence": "75% wrinkle reduction in two months; 58% firmer skin; 36% fewer wrinkles in 24 hours.",
@@ -221,7 +220,7 @@
     "category": "facial-treatment",
     "step": 6,
     "applicationSecret": "Apply to target body areas such as thighs, abdomen, and arms with an upward massage until fully absorbed. Use daily.",
-    "enhancedBenefits": "Targets stubborn fat deposits to redefine the body silhouette; enhances firmness and elastic recovery; visibly smooths the appearance of cellulite; revitalizes microcirculation with a cooling sensation; and features a lightweight, non-staining formula.",
+    "enhancedBenefits": "Targets stubborn fat deposits to redefine the body silhouette; enhances firmness and elastic recovery; visibly smooths the appearance of cellulite; revitalizes microcirculation with a cooling, fresh sensation; and features a lightweight, non-staining formula.",
     "activeIngredients": "Glutrapeptide® (1%), Cafeisilane SC® (3%), Hydroviton® Plus (1%), Menthol.",
     "scientificEvidence": "Visible contour reduction, hydration, and firmness.",
     "verification": []

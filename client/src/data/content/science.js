@@ -7,10 +7,9 @@ export const technologies = [
   {
     id: 'led', label: 'LED',
     devices: [
-      { slug: 'luster-centurion-led-pro-5-0', phrase: '7 LED colors plus NIR', from: 'enhancedBenefits' },
-      { slug: 'luster-hair-growth-omega-5-0', phrase: 'LLLT-LED system with 352 diodes', from: 'enhancedBenefits' },
-      { slug: 'luster-korean-mask', phrase: '1,064 LED lights', from: 'enhancedBenefits' },
-      { slug: 'luster-led-neck-and-chin-mask', phrase: 'Red LED and NIR light', from: 'enhancedBenefits' },
+      { slug: 'luster-centurion-led-pro-5-0', phrase: 'LED & NIR', from: 'enhancedBenefits' },
+      { slug: 'luster-hair-growth-omega-5-0', phrase: 'LLLT-LED SYSTEM WITH 352 DIODES', from: 'enhancedBenefits' },
+      { slug: 'luster-korean-mask', phrase: '1,064 LED LIGHTS', from: 'enhancedBenefits' },
       { slug: 'luster-tech-eye-mask', phrase: 'Red LED Light', from: 'enhancedBenefits' },
       { slug: 'luster-tech-body-slim-x4', phrase: 'LED, EMS, RF, and Slim', from: 'enhancedBenefits' },
     ],
@@ -18,14 +17,13 @@ export const technologies = [
   {
     id: 'nir', label: 'NIR',
     devices: [
-      { slug: 'luster-centurion-led-pro-5-0', phrase: '7 LED colors plus NIR', from: 'enhancedBenefits' },
-      { slug: 'luster-hair-growth-omega-5-0', phrase: 'Red LED plus NIR', from: 'enhancedBenefits' },
-      { slug: 'luster-led-neck-and-chin-mask', phrase: 'Red LED and NIR light', from: 'enhancedBenefits' },
+      { slug: 'luster-centurion-led-pro-5-0', phrase: 'LED & NIR', from: 'enhancedBenefits' },
+      { slug: 'luster-hair-growth-omega-5-0', phrase: '650nm Red + 850nm NIR', from: 'enhancedBenefits' },
     ],
   },
   {
     id: 'lllt', label: 'LLLT',
-    devices: [{ slug: 'luster-hair-growth-omega-5-0', phrase: 'LLLT-LED system with 352 diodes', from: 'enhancedBenefits' }],
+    devices: [{ slug: 'luster-hair-growth-omega-5-0', phrase: 'LLLT-LED SYSTEM WITH 352 DIODES', from: 'enhancedBenefits' }],
   },
   {
     id: 'ems', label: 'EMS',

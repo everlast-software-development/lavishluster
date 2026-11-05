@@ -1,12 +1,8 @@
 /* ==========================================================================
    Home 05 — The Science (pearl) · ≈680px at 1440, no photograph
    ========================================================================== */
+/* Padding: .home-band's --section-y, top and bottom equal, like the sections around it. */
 .home-science { background: var(--c-pearl); }
-/* Desktop band height (≈730px at 1440, a little more air than the sections around it), content centred within it. */
-@media (min-width: 1024px) {
-  .home-science { display: flex; align-items: center; min-height: clamp(38rem, 50.7vw, 48rem); }   /* ≈730px at 1440 */
-  .home-science > .container { flex: 1; }
-}
 .home-science__grid {
   display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); row-gap: 3rem;
   align-items: center;
@@ -24,11 +20,22 @@
   display: flex; align-items: baseline; gap: 1.5rem;
   padding: 1.25rem 0 1.375rem; border-top: 1px solid var(--c-ink-a14);
 }
+/* An odd count: the last item spans both columns, so the list ends level. */
+.home-science__tech li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+/* Closing line under the last row (one item when it spans, the last two when the count is even). */
+.home-science__tech li:last-child,
+.home-science__tech li:nth-last-child(2):nth-child(odd) { border-bottom: 1px solid var(--c-ink-a14); }
 .home-science__num { flex: none; font-size: var(--t-label); font-weight: 500; letter-spacing: 0.08em; color: var(--c-gold-text); font-variant-numeric: lining-nums tabular-nums; }
 .home-science__name { font-size: 1.625rem; font-weight: 200; line-height: 1.2; letter-spacing: 0.08em; text-transform: uppercase; }
 
 @media (max-width: 1023px) {
   .home-science__grid { grid-template-columns: minmax(0, 1fr); }
   .home-science__text, .home-science__tech { grid-column: 1 / -1; }
+}
+/* Phones: one column, a line between every item and a closing line under the last. */
+@media (max-width: 767px) {
+  .home-science__tech { grid-template-columns: minmax(0, 1fr); }
+  .home-science__tech li:nth-last-child(2):nth-child(odd) { border-bottom: 0; }
+  .home-science__tech li:last-child { border-bottom: 1px solid var(--c-ink-a14); }
 }
 @media (max-width: 479px) { .home-science__name { font-size: 1.25rem; } .home-science__tech li { gap: 1rem; } }

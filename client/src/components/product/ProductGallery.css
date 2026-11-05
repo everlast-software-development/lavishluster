@@ -1,0 +1,47 @@
+/* Product detail gallery — adds only the interaction layer; the main image, the mat and the thumbnail grid
+   (.pdp-hero__gallery in Product.css) keep their existing sizes and spacing. */
+
+/* Main image: every image stacked in the same 4:5 mat, the active one faded in. */
+.pdp-gallery__main { touch-action: pan-y; }
+.pdp-gallery__main > .pdp-gallery__slide {
+  position: absolute; inset: 0;
+  opacity: 0; transition: opacity 0.3s var(--ease);
+}
+.pdp-gallery__main > .pdp-gallery__slide.is-active { opacity: 1; }
+
+/* Prev / next: thin chevrons on a translucent white square, hidden until hover on pointer devices. */
+.pdp-gallery__arrow {
+  position: absolute; top: 50%; z-index: 1; transform: translateY(-50%);
+  display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0;
+  border: 0; border-radius: 0; cursor: pointer;
+  background: color-mix(in srgb, var(--c-white) 72%, transparent); color: var(--c-ink);
+  opacity: 0; transition: opacity 0.3s var(--ease), background-color 0.3s var(--ease);
+}
+.pdp-gallery__arrow--prev { left: 0.75rem; }
+.pdp-gallery__arrow--next { right: 0.75rem; }
+.pdp-gallery__arrow:hover { background: var(--c-white); }
+.pdp-gallery__main:hover .pdp-gallery__arrow,
+.pdp-gallery__arrow:focus-visible { opacity: 1; }
+@media (hover: none) { .pdp-gallery__arrow { opacity: 1; } }
+
+/* Announced to screen readers only. */
+.pdp-gallery__status {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Thumbnails: buttons filling the existing grid cells; others dimmed, the active one framed in gold. */
+.pdp-gallery__thumb {
+  position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer;
+  opacity: 0.6; transition: opacity 0.3s var(--ease);
+}
+.pdp-gallery__thumb:hover, .pdp-gallery__thumb.is-active { opacity: 1; }
+.pdp-gallery__thumb::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  border: 1px solid transparent; transition: border-color 0.3s var(--ease);
+}
+.pdp-gallery__thumb.is-active::after { border-color: var(--c-gold); }
+
+@media (prefers-reduced-motion: reduce) {
+  .pdp-gallery__slide, .pdp-gallery__arrow, .pdp-gallery__thumb, .pdp-gallery__thumb::after { transition: none; }
+}
